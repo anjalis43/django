@@ -1,0 +1,34 @@
+{% extends 'index.html' %}
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+       {% block content1 %}
+      <h1 >Admin Home Page</h1>
+
+    <table>
+    <tr>
+        <ul><a href="teachers">Teacher Register</a></ul>
+        <ul><a href="viewstudent">View Student</a></ul>
+        <ul><a href="viewteacher">View Teacher</a></ul>
+        <ul><a href="logouts">Logout</a></ul>
+
+    
+    </tr>
+    </table>
+    {% endblock content1 %}
+
+     {% block content2 %}
+
+    <img src="{% static 'assets/img/about/about-square-15.webp' %}" class="img-fluid" alt="About Image" loading="lazy">
+    
+     {% endblock content2 %}
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+{% extends 'index.html' %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     
+      {% block content1 %}
+        
+    
+         <!-- <div style=" height: 50px;"> -->
+                <h1>LOGIN PAGE</h1>
+               
+                   
+                    <ul><a href="register">REGISTER</a></ul>
+        
+                     <ul><a href="logins">LOGIN</a></ul> 
+                 
+                    
+            
+
+            
+       
+      
+        
+      
+         
+    {% endblock content1 %}
+       
+      
+    {% block content2 %}
+      <form action="" method="post" enctype="multipart/form-data">
+
+        {% csrf_token %} 
+
+        
+       <img src="{% static 'image/download.jpeg' %}" class="img-fluid" alt="About Image" loading="lazy"><br><br>
+           
+                    
+                    
+                    <ul>username<input type="text" name="username"></ul>
+                    <ul>password<input type="password" name="password"></ul>
+                    <ul><button>submit</button></ul>
+    </form><br><br>
+
+              
+      {% endblock content2 %}
+
+    
+</body>
+</html>

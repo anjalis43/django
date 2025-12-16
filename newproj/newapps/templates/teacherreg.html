@@ -1,0 +1,47 @@
+{% extends 'index.html' %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      {% block content1 %}
+        
+        <!-- <img src="{% static 'image/write.png' %}" > -->
+
+        <h1 style="text-align: center;">Teachers Registration</h1>
+        <ul><a href="viewstudent">View Student</a></ul>
+        <ul><a href="viewteacher">View Teacher</a></ul>
+        <ul><a href="logouts">Logout</a></ul>
+
+        {% endblock content1 %}
+        {% block content2 %}
+        <form action="" method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        <label>username</label>
+        <input type="text" name="username" id="" placeholder="enter username"><br><br>
+        <label>password</label>
+        <input type="password" name="password" id="" placeholder="enter password"><br><br>
+        <label>firstname</label>
+        <input type="text" name="firstname" id="" placeholder="enter your firstname"><br><br>
+        <label>lastname</label>
+        <input type="text" name="lastname" id="" placeholder="enter your lastname"><br><br>
+        <label>email</label>
+        <input type="email" name="email" id="" placeholder="enter your email"><br><br>
+        <label>address</label>
+        <input type="text" name="address" id="" placeholder="enter your address"><br><br>
+        <label>salary</label>
+        <input type="number" name="salary" id="" placeholder="enter your guardian name"><br><br>
+        <label>phonenumber</label>
+        <input type="number" name="phone_number" id="" placeholder="enter your number"><br><br>
+        <label>experience</label>
+        <input type="number" name="experience" id="" placeholder="enter your experience"><br><br>
+        <input type="submit" value="submit">
+    </form>
+    {% endblock content2 %}
+
+</body>
+</html>

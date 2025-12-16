@@ -1,0 +1,46 @@
+{% extends 'index.html' %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     {% block content1 %}
+     <h2>TEACHER TABLE</h2>
+     
+        <ul><a href="teachers">Teacher Register</a></ul>
+        <ul><a href="viewstudent">View Student</a></ul>
+        <ul><a href="logouts">Logout</a></ul>
+     {% endblock content1 %}
+
+     {% block content2 %}
+     <table border="5" >
+        <tr>
+        <th>firstname</th>
+        <th>lastname</th>
+        <th>email</th>
+        <th>address</th>
+        <th>salary</th>
+        <th>experience</th>
+        <th>phonenumber</th>
+        </tr>
+     
+        {% for i in data %}
+        <tr>
+            <td>{{i.teacher_id.first_name}}</td>
+            <td>{{i.teacher_id.last_name}}</td>
+            <td>{{i.teacher_id.email}}</td>
+            <td>{{i.teacher_id.address}}</td>
+            <td>{{i.salary}}</td>
+            <td>{{i.experience}}</td>
+            <td>{{i.teacher_id.phone_number}}</td>
+            </tr>
+        {% endfor %}
+    </table>
+     {% endblock content2 %}
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+{% extends 'index.html' %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      {% block content1 %}
+      <h1 >UPDATE TEACHER</h1>
+      {% endblock content1 %}
+       {% block content2 %}  
+     <form action="/updateteacher/{{view.id}}" method="post">
+        {% csrf_token %}
+        firstname:<input type="text" name="first_name" id="" value="{{data.first_name}}"><br><br>
+        lastname:<input type="text"  name="last_name" id="" value="{{data.last_name}}"><br><br>
+        salary:<input type="number" name="salary" id="" value="{{view.salary}}"><br><br>
+        email:<input type="email" name="email" id="" value="{{data.email}}"><br><br>
+        address:<input type="text" name="address" id="" value="{{data.address}}"><br><br>
+        phone_number:<input type="number" name="phone_number" id="" value="{{data.phone_number}}"><br><br>
+        experience:<input type="number" name="experience" id="" value="{{view.experience}}"><br><br>
+
+      
+        <input type="submit" value="update">
+      {% endblock content2 %}
+
+
+    </form>
+</body>
+</html>
